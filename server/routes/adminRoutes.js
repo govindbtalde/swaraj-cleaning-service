@@ -32,6 +32,7 @@ router.post('/upload', auth, upload.single('image'), (req, res) => {
     res.json({ imageUrl: req.file.path });
 });
 
+
 // 3. Banners CRUD
 router.get('/banners', auth, async (req, res) => {
     const [rows] = await db.query('SELECT * FROM banners ORDER BY sort_order ASC, id DESC');

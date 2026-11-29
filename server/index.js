@@ -52,3 +52,4 @@ app.listen(PORT, '0.0.0.0', async () => {
     console.log(`Swaraj Cleaning Server running on port ${PORT}`);
     await initializeDefaults();
 });
+
