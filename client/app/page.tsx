@@ -133,10 +133,10 @@ export default function HomePage() {
                       <span className="inline-block bg-teal-500/90 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
                         Swaraj Cleaning Service
                       </span>
-                      <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+                      <h1 className="text-3xl sm:text-5xl font-extrabold leading-tight">
                         {banner.title}
                       </h1>
-                      <p className="text-xs sm:text-base md:text-lg text-slate-100 mt-2 sm:mt-4 max-w-xl">{banner.subtitle}</p>
+                      <p className="text-sm sm:text-lg text-gray-200">{banner.subtitle}</p>
                       <button
                         onClick={() => setIsBookModalOpen(true)}
                         className="bg-teal-500 hover:bg-teal-600 text-white font-bold px-6 py-3 rounded-xl shadow-lg transition cursor-pointer"
@@ -155,10 +155,9 @@ export default function HomePage() {
       {/* 2. THREE MAIN SERVICE CARDS (Full House, Office, Customised Cleaning) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900">
             Our Core Cleaning Packages
           </h2>
-
           <p className="text-gray-500 mt-1">Choose a complete cleaning package tailored for you</p>
         </div>
 

@@ -31,33 +31,12 @@ export default function Header() {
 
                 {/* Right: WhatsApp, Call, Book Now, Cart */}
                 <div className="flex items-center gap-2 sm:gap-3">
-                    {/* WhatsApp Icon */}
-                    <a
-                        href={`https://wa.me/${whatsapp}?text=${whatsappMsg}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Chat on WhatsApp"
-                        className="p-2.5 rounded-full bg-green-50 text-green-600 hover:bg-green-600 hover:text-white transition"
-                        title="WhatsApp Us"
-                    >
-                        <MessageCircle className="w-5 h-5" />
-                    </a>
 
-                    {/* Direct Call Icon */}
-                    <a
-                        href={`tel:${phone}`}
-                        aria-label="Call Us"
-                        className="p-2.5 rounded-full bg-blue-50 text-blue-600 hover:bg-blue-600 hover:text-white transition"
-                        title="Call Now"
-                    >
-                        <Phone className="w-5 h-5" />
-                    </a>
-
-                    {/* Book Now Button */}
                     <button
                         onClick={() => setIsBookModalOpen(true)}
-                        className="bg-teal-600 hover:bg-teal-700 text-white font-semibold px-4 py-2.5 rounded-xl text-sm shadow-sm transition cursor-pointer"
+                        className="bg-teal-600 hover:bg-teal-700 text-white font-semibold px-2.5 py-1.5 sm:px-4 sm:py-2.5 rounded-lg sm:rounded-xl text-xs sm:text-sm whitespace-nowrap shadow-sm transition cursor-pointer"
                     >
+
                         Book Now
                     </button>
 
